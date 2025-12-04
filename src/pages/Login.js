@@ -50,6 +50,7 @@ export default function Login() {
                     onFinish={onFinish}
                     layout="vertical"
                     size="large"
+
                 >
                     <Form.Item
                         name="email"
@@ -75,18 +76,12 @@ export default function Login() {
                         />
                     </Form.Item>
 
-                    <Form.Item>
-                        <Button type="primary" htmlType="submit" block loading={loading}>
+                    <Form.Item style={{ display: 'flex', justifyContent: 'center' }}>
+                        <Button style={{ width: '100px' }} type="primary" htmlType="submit" block loading={loading}>
                             Sign In
                         </Button>
                     </Form.Item>
                 </Form>
-
-                <div className="login-footer">
-                    <Text type="secondary" className="text-xs">
-                        Use email: admin@example.com / password: password
-                    </Text>
-                </div>
             </Card>
         </div>
     );

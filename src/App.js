@@ -27,7 +27,7 @@ export default function App() {
         <Route path="/login" element={<Login />} />
 
         <Route path="/" element={<MainLayout />}>
-          <Route index element={<Navigate to="/dashboard" replace />} />
+          <Route index element={<Navigate to="/login" replace />} />
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="projects" element={<ProjectManagement />} />
           <Route path="projects/:projectId/forms" element={<FormManagement />} />

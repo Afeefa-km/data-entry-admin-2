@@ -20,7 +20,7 @@ export default function ClientManagement() {
     const [isActivateModalVisible, setIsActivateModalVisible] = useState(false);
     const [currentClient, setCurrentClient] = useState(null);
     const [activateForm] = Form.useForm();
-    const [selectedStatusFilters, setSelectedStatusFilters] = useState(['Registered']);
+    const [selectedStatusFilters, setSelectedStatusFilters] = useState(['Registered', 'Pending']);
     const [isRegisteredUserFiltered, setIsRegisteredUserFiltered] = useState(true);
 
     const deleteClient = (key) => {

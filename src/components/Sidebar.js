@@ -80,7 +80,6 @@ export default function Sidebar() {
                 {
                     key: 'all-allocated-projects',
                     label: 'Allocated Projects',
-                    icon: <FileTextOutlined />,
                     onClick: () => navigate('/all-allocated-projects')
                 }
             ]
